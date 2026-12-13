@@ -3,7 +3,7 @@ description: >-
   Server-side paginated data table for Flutter admin panels. Headless
   controller, debounced search, filters, sorting, page cache, and built-in
   RTL with Persian and Arabic digits.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/MohoCoder1/paged_admin_table
 repository: https://github.com/MohoCoder1/paged_admin_table
 issue_tracker: https://github.com/MohoCoder1/paged_admin_table/issues
