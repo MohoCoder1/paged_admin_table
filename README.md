@@ -13,7 +13,7 @@ Persian and Arabic strings and digits.
 
 ![paged_admin_table demo](https://raw.githubusercontent.com/MohoCoder1/paged_admin_table/main/doc/demo.gif)
 
-**[Live demo](https://mohocoder1.github.io/paged_admin_table/)**
+**[Live demo](https://mohocoder1.github.io/paged_admin_table/)** · **[Article: how it works](https://medium.com/@mohocoder/admin-tables-in-flutter-that-dont-load-your-whole-database-c53f6ff58bd4)**
 
 ## Features
 
